@@ -1,0 +1,11 @@
+{
+  "papers": [
+    {
+      "file_id": "test_paper_1",
+      "title": "Test Paper on Machine Learning",
+      "introduction": "This is a test paper about machine learning applications.",
+      "markdown_path": "E:\\cli\\literature_workflow\\simple_retrieval_tool\\test_data\\markdown\\test_paper_1.md",
+      "compression_path": "E:\\cli\\literature_workflow\\simple_retrieval_tool\\test_data\\compression\\test_paper_1.txt"
+    }
+  ]
+}

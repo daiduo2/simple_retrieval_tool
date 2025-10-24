@@ -1,0 +1,65 @@
+{
+  "mcpServers": {
+    "literature-retrieval": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "cwd": ".",
+      "env": {
+        "LITERATURE_ROOT_DIR": "e:\\cli\\scispark\\AstroInsight-main\\temp\\mcp_user\\147de8a1-e282-4c3c-8647-e093fa2509c0\\agentic RAG\\Paper",
+        "QWEN_API_KEY": "your_qwen_api_key_here"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "search_literature",
+      "description": "搜索相关文献，基于关键词匹配返回相关文献列表",
+      "parameters": {
+        "query": {
+          "type": "string",
+          "description": "搜索查询关键词"
+        },
+        "max_results": {
+          "type": "integer",
+          "description": "最大返回结果数",
+          "default": 10
+        }
+      }
+    },
+    {
+      "name": "smart_text_retrieval",
+      "description": "智能文本召回模式，使用LLM扩展关键词并分析全文相关性，返回最相关的文本片段",
+      "parameters": {
+        "query": {
+          "type": "string",
+          "description": "搜索查询"
+        },
+        "max_snippets": {
+          "type": "integer",
+          "description": "最大返回文本片段数",
+          "default": 5
+        }
+      }
+    },
+    {
+      "name": "extract_metadata",
+      "description": "提取文献元数据，扫描文献目录并提取所有文献的元数据信息",
+      "parameters": {}
+    },
+    {
+      "name": "get_system_status",
+      "description": "获取系统状态信息，包括配置状态、文献数据库状态等",
+      "parameters": {}
+    },
+    {
+      "name": "expand_keywords",
+      "description": "扩展查询关键词，使用LLM和同义词库扩展原始查询",
+      "parameters": {
+        "query": {
+          "type": "string",
+          "description": "原始查询"
+        }
+      }
+    }
+  ]
+}
